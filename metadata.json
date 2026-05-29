@@ -1,0 +1,6 @@
+{
+  "name": "Cipher Notes",
+  "description": "A comprehensive note-taking application combining folders and labels, rich media, real-time Morse cipher toggle, and an Obsidian-styled force-directed networked graph.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
